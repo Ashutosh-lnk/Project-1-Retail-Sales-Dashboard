@@ -1,4 +1,4 @@
-# Project-1-Retail-Sales-Dashboard
+# Retail-Sales-Dashboard
 Created analytical report, using raw data 'Retail Superstore Sales' from Kaggle, with the help of Excel, SQL and Power BI
 I had extracted Superstore data from Kaggle as csv files
 Performed data cleaning and multiple table extraction using EXCEL.
